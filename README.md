@@ -7,7 +7,6 @@
 ![AI](https://img.shields.io/badge/Generative-AI-red?style=for-the-badge)
 
 ---
-
 # 📌 About
 
 This repository contains hands-on examples of **LangChain** concepts.
